@@ -105,7 +105,6 @@ Project Olympus is designed for a mix and match of different motherboards in the
 | [http://files.opencompute.org/oc/public.php?service=files&t=f6625e78abbb368fbdf9f13135d1fd4b&download Qualcomm Centriq 2400 Motherboard for Project Olympus]
 | Qualcomm Single-SoC Motherboard shown at OCP March 2017 Summit
 |}
-[[Media:Example.ogg]]
 
 ===Project Olympus Expansion Chassis===
 Project Olympus features mix and match expansion modules.
